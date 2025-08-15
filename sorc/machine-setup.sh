@@ -35,7 +35,7 @@ elif [[ -d /opt/spack-stack && -v SINGULARITY_CONTAINER ]]; then
     source /usr/lmod/lmod/init/$__ms_shell
     target=container
     module purge
-elif [[ -d /scratch1 ]] ; then
+elif [[ -d /scratch3 ]] ; then
     # We are on NOAA Hera
     if ( ! eval module help > /dev/null 2>&1 ) ; then
         echo load the module command 1>&2
